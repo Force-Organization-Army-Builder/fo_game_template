@@ -51,11 +51,12 @@ One source per repository. A repo holds one game, or a few closely associated ga
 
 ```
 forceorg.json     manifest: lists the games and files provided
+CHANGELOG.md      what changed in each version, shown to players in the app
 game.json         the game's vocabulary and shared records
 factions/         one file per faction
 sub-factions/     one file per sub-faction (optional)
 ```
 
-Files not listed in `forceorg.json` are not loaded.
+Files not listed in `forceorg.json` are not loaded. The exception is `CHANGELOG.md`: the app finds it by name, so keep it beside `forceorg.json` and don't list it there. See [CONTRIBUTING.md](CONTRIBUTING.md#changelog) for its format.
 
 Extensions (`extends`: a source that adds to another source's game) validate with the CLI but are not loaded by the app yet.
